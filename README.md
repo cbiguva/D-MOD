@@ -17,17 +17,7 @@ Each iteration is a minorize–maximize step on a lower bound of the smoothed
 log-posterior, so every iteration provably increases the objective — with no
 step size to tune and no Lipschitz constant to estimate.
 
-```
-x ← 0
-for σ_t in σ_max … σ_min:                                   # T annealing levels
-    repeat K times:                                         # minorize–maximize
-        renoise    x_s ~ N(x, σ_t² I),   s = 1 … S
-        denoise    x̂₀(x_s)                                  # pretrained diffusion prior
-        average    x̃₀ ← (1/S) Σ_s x̂₀(x_s)                   # ∇ of the prior term
-        maximize   (AᴴA/β_y² + I/σ_t²) x  =  Aᴴy/β_y² + x̃₀/σ_t²
-                                                            # exact maximizer, L CG steps
-return x
-```
+[![D-MOD Schematic](assets/schematic.png)]
 
 Each level is warm-started from the preceding one. Total NFE = `T · S · K`.
 
