@@ -17,7 +17,7 @@ Each iteration is a minorize–maximize step on a lower bound of the smoothed
 log-posterior, so every iteration provably increases the objective — with no
 step size to tune and no Lipschitz constant to estimate.
 
-[Download the D-MOD paper (PDF)](images/tmi-schematic.pdf)
+[![D-MOD Paper](images/tmi-schematic.pdf)
 
 Each level is warm-started from the preceding one. Total NFE = `T · S · K`.
 
