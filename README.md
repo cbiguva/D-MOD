@@ -17,7 +17,7 @@ Each iteration is a minorize–maximize step on a lower bound of the smoothed
 log-posterior, so every iteration provably increases the objective — with no
 step size to tune and no Lipschitz constant to estimate.
 
-[![D-MOD Schematic](assets/schematic.png)]
+![D-MOD Schematic](assets/schematic.png)
 
 Each level is warm-started from the preceding one. Total NFE = `T · S · K`.
 
@@ -91,9 +91,6 @@ Open a notebook and run top to bottom. Each one loads the prior, defines its
 `images/`. Paths are set in the first cell (`DATA_DIR`, `MODEL_DIR`,
 `RESULTS_DIR`, `IMAGES_DIR`).
 
-The full loop takes hours. To reconstruct one slice and inspect the figures,
-uncomment the two `# break` lines at the bottom of the loop cell.
-
 Hyper-parameters live in the cell above the loop:
 
 | Paper | `D-MOD.ipynb` | Default |
@@ -109,8 +106,6 @@ Two notes. `S_schedule` holds `S = 1` while `σ_t > sigma_th` and raises it to
 of independent runs averaged: `nS = 1` gives the *Sample* column above, `nS = 10`
 the *MMSE* column.
 
-## Acknowledgements
+## Citation
 
-Score model and `dnnlib`/`torch_utils` from [NVlabs/edm](https://github.com/NVlabs/edm).
-`bart/` is the [BART toolbox](https://mrirecon.github.io/bart/) under its own
-licence (`bart/LICENSE`). Data from [fastMRI](https://fastmri.med.nyu.edu/).
+Empty
