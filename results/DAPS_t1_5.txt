@@ -1,0 +1,13 @@
+
+Settings: x5
+PSNR:
+  DAPS-MMSE : 35.701 dB
+  DAPS      : 33.243 dB
+  SENSE      : 32.528 dB
+
+SSIM:
+  DAPS-MMSE : 0.949
+  DAPS      : 0.915
+  SENSE      : 0.910
+
+Elapsed time: 57.675 sec (avg per sample)

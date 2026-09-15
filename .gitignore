@@ -1,0 +1,31 @@
+# Model weights and data are distributed separately -- see README.md
+model_weight/*
+!model_weight/.gitkeep
+data/*
+!data/.gitkeep
+
+# Notebook-generated figures and metric files
+images/*
+!images/.gitkeep
+results/*.txt
+!results/DPS_t1_5.txt
+!results/DDS_t1_5.txt
+!results/DAPS_t1_5.txt
+!results/Diff-PIR_t1_5.txt
+!results/Ann-SNORE-Prox_t1_5.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+
+# BART build artifacts (run `make` inside bart/ to regenerate)
+bart/lib/
+bart/commands/
+bart/bart
+bart/.bart.d/
+*.o
+*.a
+*.so

@@ -1,0 +1,13 @@
+
+Settings: x5
+PSNR:
+  SNORE-MMSE : 35.818 dB
+  SNORE      : 35.522 dB
+  SENSE      : 32.528 dB
+
+SSIM:
+  SNORE-MMSE : 0.948
+  SNORE      : 0.945
+  SENSE      : 0.910
+
+Elapsed time: 100.345 sec (avg per sample)

@@ -1,0 +1,13 @@
+
+Settings: x5
+PSNR:
+  DDS-MMSE : 35.803 dB
+  DDS      : 33.668 dB
+  SENSE      : 32.254 dB
+
+SSIM:
+  DDS-MMSE : 0.949
+  DDS      : 0.932
+  SENSE      : 0.908
+
+Elapsed time: 84.204 sec (avg per sample)

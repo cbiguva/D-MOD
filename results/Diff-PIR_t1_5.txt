@@ -1,0 +1,13 @@
+
+Settings: x5
+PSNR:
+  Diff-PIR-MMSE : 36.055 dB
+  Diff-PIR      : 35.236 dB
+  SENSE      : 32.528 dB
+
+SSIM:
+  Diff-PIR-MMSE : 0.954
+  Diff-PIR      : 0.947
+  SENSE      : 0.910
+
+Elapsed time: 35.446 sec (avg per sample)

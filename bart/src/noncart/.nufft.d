@@ -1,0 +1,29 @@
+/CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/noncart/nufft.o: \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/noncart/nufft.c \
+ src/main.h src/misc/cppmap.h src/mainlist.inc \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/misc/misc.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/misc/nested.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/misc/cppwrap.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/misc/debug.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/misc/dllspec.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/misc/types.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/misc/version.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/misc/opts.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/num/multind.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/num/flpmath.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/num/filter.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/num/fft.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/num/shuffle.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/num/ops.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/num/multiplace.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/num/triagmat.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/num/compress.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/num/vptr.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/num/vptr_fun.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/linops/linop.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/linops/someops.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/linops/fmac.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/noncart/grid.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/noncart/nufft_chain.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/noncart/nufft.h \
+ /CBIG-Project-ECE/kawsar/Foundation_model/fastMRI-edm/bart/src/noncart/nufft_priv.h

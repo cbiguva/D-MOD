@@ -1,0 +1,13 @@
+
+Settings: x5
+PSNR:
+  DPS-MMSE : 34.452 dB
+  DPS      : 32.331 dB
+  SENSE      : 32.528 dB
+
+SSIM:
+  DPS-MMSE : 0.939
+  DPS      : 0.905
+  SENSE      : 0.910
+
+Elapsed time: 239.906 sec (avg per sample)
