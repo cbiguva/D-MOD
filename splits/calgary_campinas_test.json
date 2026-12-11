@@ -1,0 +1,345 @@
+{
+ "note": "Table I(B). 20 subjects x 10 slices. No tuning on Calgary-Campinas. Slice indices are 0-based positions along the readout axis (256) of the volume prepared by scripts/prepare_calgary.py; files are <name>.h5 in the 12-channel set.",
+ "items": [
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e15652s14_P51712.7",
+   "slices": [
+    110,
+    97,
+    143,
+    113,
+    111,
+    159,
+    104,
+    157,
+    102,
+    139
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e14542s5_P52224.7",
+   "slices": [
+    107,
+    133,
+    123,
+    98,
+    97,
+    101,
+    109,
+    110,
+    128,
+    134
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e15197s3_P53760.7",
+   "slices": [
+    99,
+    131,
+    108,
+    141,
+    137,
+    140,
+    130,
+    122,
+    110,
+    124
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e14691s3_P06656.7",
+   "slices": [
+    131,
+    147,
+    151,
+    96,
+    144,
+    158,
+    106,
+    140,
+    123,
+    117
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e14531s6_P68096.7",
+   "slices": [
+    131,
+    105,
+    109,
+    144,
+    117,
+    102,
+    101,
+    120,
+    154,
+    118
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e14692s5_P14848.7",
+   "slices": [
+    140,
+    134,
+    112,
+    147,
+    98,
+    142,
+    125,
+    130,
+    103,
+    120
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e14258s3_P76800.7",
+   "slices": [
+    106,
+    131,
+    114,
+    149,
+    136,
+    135,
+    152,
+    151,
+    119,
+    132
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e16673s13_P31744.7",
+   "slices": [
+    120,
+    141,
+    100,
+    98,
+    138,
+    110,
+    145,
+    114,
+    101,
+    150
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e14583s3_P21504.7",
+   "slices": [
+    125,
+    151,
+    102,
+    120,
+    113,
+    159,
+    136,
+    149,
+    119,
+    106
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e14313s5_P37888.7",
+   "slices": [
+    143,
+    118,
+    109,
+    138,
+    113,
+    140,
+    139,
+    137,
+    100,
+    134
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e14584s5_P30208.7",
+   "slices": [
+    117,
+    130,
+    142,
+    111,
+    106,
+    125,
+    120,
+    113,
+    136,
+    140
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e14498s5_P60928.7",
+   "slices": [
+    124,
+    139,
+    116,
+    149,
+    145,
+    155,
+    99,
+    110,
+    148,
+    98
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e15183s3_P52224.7",
+   "slices": [
+    136,
+    121,
+    113,
+    100,
+    109,
+    154,
+    132,
+    152,
+    141,
+    116
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e14120s11_P66048.7",
+   "slices": [
+    123,
+    137,
+    127,
+    121,
+    152,
+    154,
+    158,
+    125,
+    105,
+    112
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e16673s3_P24576.7",
+   "slices": [
+    113,
+    111,
+    143,
+    131,
+    130,
+    112,
+    157,
+    133,
+    123,
+    152
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e14110s3_P59904.7",
+   "slices": [
+    147,
+    119,
+    110,
+    104,
+    128,
+    127,
+    101,
+    144,
+    99,
+    103
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e15521s3_P33280.7",
+   "slices": [
+    115,
+    136,
+    106,
+    146,
+    139,
+    123,
+    134,
+    100,
+    120,
+    151
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e15652s4_P45056.7",
+   "slices": [
+    155,
+    129,
+    112,
+    131,
+    151,
+    96,
+    139,
+    142,
+    103,
+    153
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e14264s3_P08192.7",
+   "slices": [
+    130,
+    145,
+    137,
+    117,
+    103,
+    114,
+    123,
+    106,
+    125,
+    96
+   ]
+  },
+  {
+   "dataset": "Calgary-Campinas-359 (12-channel)",
+   "split": "test",
+   "file": "e14280s3_P44032.7",
+   "slices": [
+    129,
+    158,
+    128,
+    144,
+    107,
+    157,
+    102,
+    151,
+    136,
+    115
+   ]
+  }
+ ]
+}

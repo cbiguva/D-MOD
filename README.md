@@ -1,111 +1,124 @@
 # D-MOD: Diffusion Mode Estimation for Accelerated MRI
 
-Reference implementation of **D-MOD** and the baselines it is compared against.
+Code for **D-MOD** and our implementations of the seven methods it is compared with, the prior weights, the tuned
+settings, and the slice lists of every experiment. The notebooks reproduce Table I of the paper.
 
-> Md Kawsar Ahmed and Jacob Mathews, *D-MOD: Diffusion Mode Estimation for
-> Accelerated MRI*, IEEE Transactions on Medical Imaging (2026).
+> Md Kawsar Ahmed and Mathews Jacob, *D-MOD: Diffusion mode estimation for accelerated MRI*,
+> [arXiv:2610.40110](https://arxiv.org/abs/2610.40110) (2026).
 
-Most diffusion-based MRI reconstruction methods are posterior *samplers*: each
-run returns a random draw, so a reproducible result needs many samples averaged
-together. D-MOD instead estimates a **mode** of the posterior. One deterministic
-reconstruction matches or beats the 10-sample MMSE estimates of the baselines at
-an order of magnitude less compute.
+Most diffusion-based MRI reconstruction methods are posterior *samplers*: each run returns a random draw, so a reproducible
+result needs many samples averaged together. D-MOD instead estimates a **mode** of the posterior. Each iteration is a
+minorize-maximize step on a lower bound of the smoothed log-posterior, so every iteration increases the objective, with no
+step size to tune.
 
-## Method
-
-Each iteration is a minorize–maximize step on a lower bound of the smoothed
-log-posterior, so every iteration provably increases the objective — with no
-step size to tune and no Lipschitz constant to estimate.
-
-![D-MOD Schematic](assets/schematic.png)
-
-Each level is warm-started from the preceding one. Total NFE = `T · S · K`.
-
-## Results
-
-This repository reproduces one row of Table I: **fastMRI brain, axial T1, 1-D
-Cartesian ×5, 12 ACS lines, 30 subjects.** *Sample* is a single reconstruction;
-*MMSE* averages 10 independent runs.
-
-| Method | Sample (PSNR/SSIM) | MMSE (PSNR/SSIM) |
-| --- | --- | --- |
-| DPS | 32.33 / 0.905 | 34.45 / 0.939 |
-| DAPS | 33.24 / 0.915 | 35.70 / 0.949 |
-| DDS | 33.67 / 0.932 | 35.80 / 0.949 |
-| DiffPIR | 35.24 / 0.947 | 36.06 / 0.954 |
-| SNORE-P | 35.52 / 0.945 | 35.82 / 0.948 |
-| **D-MOD** | **36.07 / 0.952** | **36.20 / 0.952** |
-
-A single D-MOD reconstruction takes 3.5 s per slice against 3.8–25.5 s for the
-baselines, and 34.9 s against 37.8–255.2 s for the 10-sample estimates.
-
-`results/` holds the metric files these numbers come from; the D-MOD notebook
-writes its own on the first run.
+![D-MOD schematic](assets/schematic.png)
 
 ## Contents
 
-| Notebook | Method |
+| Path | |
 | --- | --- |
-| `D-MOD.ipynb` | **D-MOD** (proposed) |
-| `DPS.ipynb` | DPS — Diffusion Posterior Sampling |
-| `DAPS.ipynb` | DAPS — Decoupled Annealing Posterior Sampling |
-| `DDS.ipynb` | DDS — Decomposed Diffusion Sampling |
-| `Diff-PIR.ipynb` | DiffPIR — Diffusion Plug-and-Play Image Restoration |
-| `Ann-SNORE-Prox.ipynb` | SNORE-P — annealed proximal stochastic denoising regularization |
-
-All six share the same score model, subjects, forward operator and
-undersampling mask, and differ only in the sampler.
-
-| Support code | Purpose |
-| --- | --- |
-| `Sense.py` | Multi-coil SENSE operator: forward `A`, adjoint `AHb`, normal `AHA`, regularised inverse `inv` (the CG solve above). |
-| `cg.py` | Conjugate-gradient block. |
-| `dnnlib/`, `torch_utils/` | EDM plumbing, vendored from [NVlabs/edm](https://github.com/NVlabs/edm). |
-| `bart/` | BART sources, for ESPIRiT sensitivity estimation on datasets that ship raw k-space. Not used by the experiment above — run `make` inside if you need the binary. |
+| `dmod/methods.py` | D-MOD and the baselines: DiffPIR, DDS, DAPS, DPS, SNORE-P (annealed SNORE-Prox), SGPnP, and regularized SENSE |
+| `dmod/core.py` | SENSE operator and CG solver, sampling masks, EDM denoiser wrapper, per-run noise streams, PSNR / SSIM |
+| `dmod/run.py` | Reconstruct a set of slices with one method and score every run |
+| `dmod/table.py`, `dmod/data.py` | Table I: datasets, runs, summary statistics (Holm-corrected Wilcoxon and paired t-tests) |
+| `configs/` | The setting of every method in every Table I cell, exactly as run; the measured noise levels |
+| `splits/` | Test slice lists (fastMRI brain, fastMRI knee, Calgary-Campinas) and the brain validation (tuning) slices |
+| `notebooks/` | `table1_fastmri_brain.ipynb`, `table1_calgary_campinas.ipynb`, `table1_fastmri_knee.ipynb` |
+| `scripts/` | Data preparation from the raw downloads |
+| `paper_results/` | The paper's Table I values, for comparison |
+| `weights/` | `download.py` fetches the priors from Zenodo |
+| `third_party/edm/` | `dnnlib`, `torch_utils` from [NVlabs/edm](https://github.com/NVlabs/edm), needed to load the priors |
 
 ## Setup
 
 ```bash
 conda create -n dmod python=3.12 && conda activate dmod
-pip install torch==2.4.0 torchvision==0.19.0 --index-url https://download.pytorch.org/whl/cu124
+pip install torch==2.4.0 --index-url https://download.pytorch.org/whl/cu124
 pip install -r requirements.txt
+python weights/download.py
 ```
 
-A CUDA GPU is required.
+A CUDA GPU is required. The two priors are EDM networks (`'ema'` key of the pickle):
 
-**Weights** → `model_weight/Full_fastmri_score_model.pkl`, a pickle with an
-`'ema'` key holding the conditional EDM prior trained on fastMRI brain data
-(labels: `0` = T2, `1` = T1, `8` = FLAIR; the notebooks select `1`).
-
-**Data** → `data/*.pkl`, one pickle per subject holding `cropped_kspace` and
-`coil_sensitivity_maps`, both `(S, C, H, W)` complex. The notebooks evaluate
-**every `.pkl` in `data/`**, so the validation set is whatever you put there —
-the paper uses 30 axial-T1 subjects. Undersampling is retrospective and
-generated in the notebook, so nothing needs precomputing.
-
-## Usage
-
-Open a notebook and run top to bottom. Each one loads the prior, defines its
-`sampling_step`, loops over the subjects in `data/` reconstructing every slice, writes
-`results/<method>_t1_5.txt`, and renders figures for the last slice into
-`images/`. Paths are set in the first cell (`DATA_DIR`, `MODEL_DIR`,
-`RESULTS_DIR`, `IMAGES_DIR`).
-
-Hyper-parameters live in the cell above the loop:
-
-| Paper | `D-MOD.ipynb` | Default |
+| File | Prior | Used for |
 | --- | --- | --- |
-| `T` — annealing steps | `num_steps` | 30 |
-| `S` — renoised draws per prior step | `N` | 5 |
-| `K` — inner MM iterations | `corr_steps` | 1 |
-| `L` — CG iterations per solve | `sense(iter=…)` | 10 |
-| `β_y` — measurement noise std | `eta` | 0.01 |
+| `fastmri_score_model.pkl` | fastMRI brain, class-conditional (label 0 = T2, 1 = T1, 8 = FLAIR) | Table I(A), and I(B) with the T1 label |
+| `kneemri_score_model.pkl` | fastMRI knee, unconditional | Table I(C) |
 
-Two notes. `S_schedule` holds `S = 1` while `σ_t > sigma_th` and raises it to
-`N` below, spending the sample budget where it pays off. And `nS` is the number
-of independent runs averaged: `nS = 1` gives the *Sample* column above, `nS = 10`
-the *MMSE* column.
+## Data
+
+The datasets cannot be redistributed. Download them from the official sources and prepare the listed slices:
+
+| Dataset | Source | Volumes used | Preparation |
+| --- | --- | --- | --- |
+| fastMRI brain | [fastmri.med.nyu.edu](https://fastmri.med.nyu.edu/), multicoil validation | `splits/fastmri_brain_test.json` (archive batch of each file listed) | `python scripts/prepare_fastmri_brain.py --raw <folder> --split test` |
+| fastMRI knee | [fastmri.med.nyu.edu](https://fastmri.med.nyu.edu/), multicoil validation | `splits/fastmri_knee_test.json` | `python scripts/prepare_fastmri_knee.py --raw <folder> --bart <bart>` |
+| Calgary-Campinas | [Calgary-Campinas public brain MR dataset](https://sites.google.com/view/calgary-campinas-dataset/home), 12-channel train/validation | `splits/calgary_campinas_test.json` | `python scripts/prepare_calgary.py --raw <folder> --bart <bart>` |
+
+The preparation keeps only the listed slices and estimates the coil maps by ESPIRiT: sigpy `EspiritCalib` for fastMRI brain,
+[BART](https://mrirecon.github.io/bart/) `ecalib` for knee (2D, per slice) and Calgary-Campinas (3D, per volume). The paper
+used BART v1.0.00; `<bart>` is the BART folder (with the `bart` binary and `python/`), or set `BART_TOOLBOX_PATH`. Prepared
+slices go to `data/<dataset>/<volume>.pkl`. The tuning slices of the fastMRI brain validation set are prepared with
+`--split validation`.
+
+## Reproducing Table I
+
+Open a notebook in `notebooks/` and run it top to bottom. `QUICK = True` (the default) runs 2 volumes with 2 seeds per cell
+to check the setup; `QUICK = False` runs the full table: every method, every setting, 10 seeds per slice (SENSE: 1). The last
+cells print the table in the paper's layout and the difference from `paper_results/`.
+
+From Python:
+
+```python
+import torch
+from dmod import table
+
+table.run_table("fastmri_brain", torch.device("cuda:0"), methods=["dmod", "diffpir"])
+table.show(table.summary("fastmri_brain"))
+```
+
+The seeds of the paper are fixed (`dmod.run.BASE_SEED`, one noise stream per run), so a run does not depend on the batch
+size; results agree with the paper up to GPU floating-point differences. Every method but DPS reproduces our stored runs to
+within 0.001 dB per run. DPS backpropagates through the network at every step, which amplifies these differences: a single
+DPS run on an occasional slice can move by up to ~0.5 dB between two identical calls (e.g. Calgary-Campinas, first test slice),
+while the table means are unaffected.
+
+## Using D-MOD on other data
+
+```python
+import torch
+from dmod import Ctx, load_prior, WEIGHTS
+from dmod.core import Denoiser, Sense, make_generators
+from dmod.methods import dmod
+
+net = load_prior(device, WEIGHTS["brain"])
+op = Sense(coils, mask)                        # coils (B, C, H, W), mask broadcastable to it
+ctx = Ctx(op, op.adjoint(kspace * mask), kspace * mask, Denoiser(net, "t1"), make_generators(seeds, device), H, W, device)
+x = dmod(ctx, T=30, S=5, K=1, L=3, sigma_max=1.0, sigma_min=0.02, sigma_th=0.06, eta=beta)   # beta: k-space noise SD
+```
+
+| Paper | Argument | Table I |
+| --- | --- | --- |
+| `T`, noise levels | `T`, `sigma_max`, `sigma_min` (EDM schedule, rho 7) | 30, 1.0, 0.02 |
+| `S`, denoiser draws per level | `S`, at levels with sigma <= `sigma_th` (1 above) | 5, 0.06 |
+| `K`, MM iterations per level | `K` | 1 |
+| `L`, CG iterations per data step | `L` | 3 |
+| `beta`, measurement noise SD | `eta` | measured (`configs/noise_levels.json`) |
 
 ## Citation
 
-Empty
+```bibtex
+@misc{ahmed2026dmod,
+  title         = {{D-MOD}: Diffusion mode estimation for accelerated {MRI}},
+  author        = {Ahmed, Md Kawsar and Jacob, Mathews},
+  year          = {2026},
+  eprint        = {2610.40110},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2610.40110}
+}
+```
+
+## License
+
+[CC BY-NC-SA 4.0](LICENSE), as the EDM code it builds on; the prior weights are released under the same license.

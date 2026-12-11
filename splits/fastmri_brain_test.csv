@@ -1,0 +1,91 @@
+dataset,split,contrast,file,slices
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020029.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020302.h5,2 3 4 5 6 7 8 9 10 11
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020102.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020530.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_6000564.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020194.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020126.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020563.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020526.h5,2 3 4 5 6 7 8 9 10 11
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020589.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020082.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020003.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020561.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_6000577.h5,2 3 4 5 6 7 8 9 10 11
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020455.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020325.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020129.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020197.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020564.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020446.h5,2 3 4 5 6 7 8 9 10 11
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020386.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020581.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_206_2060056.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020438.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_201_6002759.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020368.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_201_6002725.h5,2 3 4 5 6 7 8 9 10 11
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020181.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_201_6002861.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t1,file_brain_AXT1_202_2020444.h5,2 3 4 5 6 7
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_202_2020112.h5,2 3 4 5 6 7 8 9 10 11
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_205_2050240.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_205_6000136.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_202_2020152.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_202_2020276.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_202_2020147.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_206_2060045.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_206_6000206.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_202_2020021.h5,2 3 4 5 6 7 8 9 10 11
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_205_2050114.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_205_6000135.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_206_2060011.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_205_2050160.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_205_2050091.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_205_6000070.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_202_2020387.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_202_2020043.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_206_6000231.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_205_6000037.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_206_6000222.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_202_2020473.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_205_2050056.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_202_2020177.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_202_2020343.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_205_2050231.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_202_2020449.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_205_2050106.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_205_6000054.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_202_2020485.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,t2,file_brain_AXT2_202_2020525.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_201_6002949.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_200_6002536.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_210_6001526.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_201_6003015.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_200_6002462.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_200_6002584.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_210_6001492.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_200_6002477.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_200_6002574.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_200_6002605.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_201_6003001.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_210_6001538.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_200_6002447.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_201_6002985.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_210_6001927.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_200_6002562.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_201_6002873.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_200_6002603.h5,2 3 4 5 6 7 8 9 10 11
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_201_6002974.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_200_6002560.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_200_6002652.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_201_6002912.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_201_6003025.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_200_6002634.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_201_6003021.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_201_6002936.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_210_6001932.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_200_6002471.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_201_6002942.h5,2 3 4 5 6 7 8 9 10 11 12 13
+fastMRI brain (multicoil val),test,flair,file_brain_AXFLAIR_201_6002913.h5,2 3 4 5 6 7 8 9 10 11 12 13

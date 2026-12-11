@@ -1,0 +1,629 @@
+{
+ "note": "Settings of every Table I cell, as run (the per-method config passed to dmod.methods). n_seeds = runs per slice.",
+ "settings": {
+  "t1_x5": {
+   "sense": {
+    "config": {
+     "rt": 25,
+     "L": 10
+    },
+    "n_seeds": 1
+   },
+   "dmod": {
+    "config": {
+     "T": 30,
+     "S": 5,
+     "K": 1,
+     "L": 3,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0219,
+     "sigma_th": 0.06
+    },
+    "n_seeds": 10
+   },
+   "diffpir": {
+    "config": {
+     "T": 60,
+     "L": 1,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0219,
+     "lam": 0.125,
+     "zeta": 1.0
+    },
+    "n_seeds": 10
+   },
+   "dds": {
+    "config": {
+     "T": 60,
+     "L": 2,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0219,
+     "zeta": 1.0,
+     "final": "dc"
+    },
+    "n_seeds": 10
+   },
+   "daps": {
+    "config": {
+     "T": 30,
+     "ode_steps": 2,
+     "L_steps": 20,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0219,
+     "gamma_0": 0.0001199025,
+     "gamma_decay": 0.01
+    },
+    "n_seeds": 10
+   },
+   "dps": {
+    "config": {
+     "T": 60,
+     "sigma_max": 5.0,
+     "sigma_min": 0.02,
+     "step": 15.0
+    },
+    "n_seeds": 10
+   },
+   "snore": {
+    "config": {
+     "L": 50,
+     "cg_start": "zero",
+     "init": "atb",
+     "schedule": "linear",
+     "damp": null,
+     "levels": 16,
+     "iters": 48,
+     "final_iters": 12,
+     "sigma_max": 0.876,
+     "sigma_min": 0.0438,
+     "beta": 0.0219,
+     "alpha": [
+      80.0,
+      1.0
+     ],
+     "delta": 0.00191844
+    },
+    "n_seeds": 10
+   },
+   "sgpnp": {
+    "config": {
+     "K": 60,
+     "L": 50,
+     "sigma_cond": [
+      1.0,
+      0.02
+     ],
+     "sigma_inject": null,
+     "lam": 0.41700548362210965,
+     "tau": 0.5,
+     "cg_start": "zero"
+    },
+    "n_seeds": 10
+   }
+  },
+  "t1_x10": {
+   "sense": {
+    "config": {
+     "rt": 25,
+     "L": 10
+    },
+    "n_seeds": 1
+   },
+   "dmod": {
+    "config": {
+     "T": 30,
+     "S": 5,
+     "K": 1,
+     "L": 3,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0219,
+     "sigma_th": 0.06
+    },
+    "n_seeds": 10
+   },
+   "diffpir": {
+    "config": {
+     "T": 60,
+     "L": 1,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0219,
+     "lam": 0.125,
+     "zeta": 1.0
+    },
+    "n_seeds": 10
+   },
+   "dds": {
+    "config": {
+     "T": 60,
+     "L": 2,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0219,
+     "zeta": 1.0,
+     "final": "dc"
+    },
+    "n_seeds": 10
+   },
+   "daps": {
+    "config": {
+     "T": 30,
+     "ode_steps": 2,
+     "L_steps": 20,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0219,
+     "gamma_0": 0.0001199025,
+     "gamma_decay": 0.01
+    },
+    "n_seeds": 10
+   },
+   "dps": {
+    "config": {
+     "T": 60,
+     "sigma_max": 5.0,
+     "sigma_min": 0.02,
+     "step": 15.0
+    },
+    "n_seeds": 10
+   },
+   "snore": {
+    "config": {
+     "L": 50,
+     "cg_start": "zero",
+     "init": "atb",
+     "schedule": "linear",
+     "damp": null,
+     "levels": 16,
+     "iters": 48,
+     "final_iters": 12,
+     "sigma_max": 0.876,
+     "sigma_min": 0.0438,
+     "beta": 0.0219,
+     "alpha": [
+      80.0,
+      1.0
+     ],
+     "delta": 0.00191844
+    },
+    "n_seeds": 10
+   },
+   "sgpnp": {
+    "config": {
+     "K": 60,
+     "L": 50,
+     "sigma_cond": [
+      1.0,
+      0.02
+     ],
+     "sigma_inject": null,
+     "lam": 0.41700548362210965,
+     "tau": 0.5,
+     "cg_start": "zero"
+    },
+    "n_seeds": 10
+   }
+  },
+  "t2_x5": {
+   "sense": {
+    "config": {
+     "rt": 25,
+     "L": 10
+    },
+    "n_seeds": 1
+   },
+   "dmod": {
+    "config": {
+     "T": 30,
+     "S": 5,
+     "K": 1,
+     "L": 3,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0218,
+     "sigma_th": 0.06
+    },
+    "n_seeds": 10
+   },
+   "diffpir": {
+    "config": {
+     "T": 60,
+     "L": 1,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0218,
+     "lam": 0.125,
+     "zeta": 1.0
+    },
+    "n_seeds": 10
+   },
+   "dds": {
+    "config": {
+     "T": 60,
+     "L": 2,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0218,
+     "zeta": 1.0,
+     "final": "dc"
+    },
+    "n_seeds": 10
+   },
+   "daps": {
+    "config": {
+     "T": 30,
+     "ode_steps": 2,
+     "L_steps": 20,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0218,
+     "gamma_0": 0.00011881,
+     "gamma_decay": 0.01
+    },
+    "n_seeds": 10
+   },
+   "dps": {
+    "config": {
+     "T": 60,
+     "sigma_max": 5.0,
+     "sigma_min": 0.02,
+     "step": 15.0
+    },
+    "n_seeds": 10
+   },
+   "snore": {
+    "config": {
+     "L": 50,
+     "cg_start": "zero",
+     "init": "atb",
+     "schedule": "linear",
+     "damp": null,
+     "levels": 16,
+     "iters": 48,
+     "final_iters": 12,
+     "sigma_max": 0.872,
+     "sigma_min": 0.0436,
+     "beta": 0.0218,
+     "alpha": [
+      80.0,
+      1.0
+     ],
+     "delta": 0.00190096
+    },
+    "n_seeds": 10
+   },
+   "sgpnp": {
+    "config": {
+     "K": 60,
+     "L": 50,
+     "sigma_cond": [
+      1.0,
+      0.02
+     ],
+     "sigma_inject": null,
+     "lam": 0.4208399966332801,
+     "tau": 0.5,
+     "cg_start": "zero"
+    },
+    "n_seeds": 10
+   }
+  },
+  "t2_x10": {
+   "sense": {
+    "config": {
+     "rt": 25,
+     "L": 10
+    },
+    "n_seeds": 1
+   },
+   "dmod": {
+    "config": {
+     "T": 30,
+     "S": 5,
+     "K": 1,
+     "L": 3,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0218,
+     "sigma_th": 0.06
+    },
+    "n_seeds": 10
+   },
+   "diffpir": {
+    "config": {
+     "T": 60,
+     "L": 1,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0218,
+     "lam": 0.125,
+     "zeta": 1.0
+    },
+    "n_seeds": 10
+   },
+   "dds": {
+    "config": {
+     "T": 60,
+     "L": 2,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0218,
+     "zeta": 1.0,
+     "final": "dc"
+    },
+    "n_seeds": 10
+   },
+   "daps": {
+    "config": {
+     "T": 30,
+     "ode_steps": 2,
+     "L_steps": 20,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0218,
+     "gamma_0": 0.00011881,
+     "gamma_decay": 0.01
+    },
+    "n_seeds": 10
+   },
+   "dps": {
+    "config": {
+     "T": 60,
+     "sigma_max": 5.0,
+     "sigma_min": 0.02,
+     "step": 15.0
+    },
+    "n_seeds": 10
+   },
+   "snore": {
+    "config": {
+     "L": 50,
+     "cg_start": "zero",
+     "init": "atb",
+     "schedule": "linear",
+     "damp": null,
+     "levels": 16,
+     "iters": 48,
+     "final_iters": 12,
+     "sigma_max": 0.872,
+     "sigma_min": 0.0436,
+     "beta": 0.0218,
+     "alpha": [
+      80.0,
+      1.0
+     ],
+     "delta": 0.00190096
+    },
+    "n_seeds": 10
+   },
+   "sgpnp": {
+    "config": {
+     "K": 60,
+     "L": 50,
+     "sigma_cond": [
+      1.0,
+      0.02
+     ],
+     "sigma_inject": null,
+     "lam": 0.4208399966332801,
+     "tau": 0.5,
+     "cg_start": "zero"
+    },
+    "n_seeds": 10
+   }
+  },
+  "flair_x5": {
+   "sense": {
+    "config": {
+     "rt": 25,
+     "L": 10
+    },
+    "n_seeds": 1
+   },
+   "dmod": {
+    "config": {
+     "T": 30,
+     "S": 5,
+     "K": 1,
+     "L": 3,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0116,
+     "sigma_th": 0.06
+    },
+    "n_seeds": 10
+   },
+   "diffpir": {
+    "config": {
+     "T": 60,
+     "L": 1,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0116,
+     "lam": 0.125,
+     "zeta": 1.0
+    },
+    "n_seeds": 10
+   },
+   "dds": {
+    "config": {
+     "T": 60,
+     "L": 2,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0116,
+     "zeta": 1.0,
+     "final": "dc"
+    },
+    "n_seeds": 10
+   },
+   "daps": {
+    "config": {
+     "T": 30,
+     "ode_steps": 2,
+     "L_steps": 20,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0116,
+     "gamma_0": 3.3639999999999996e-05,
+     "gamma_decay": 0.01
+    },
+    "n_seeds": 10
+   },
+   "dps": {
+    "config": {
+     "T": 60,
+     "sigma_max": 5.0,
+     "sigma_min": 0.02,
+     "step": 15.0
+    },
+    "n_seeds": 10
+   },
+   "snore": {
+    "config": {
+     "L": 50,
+     "cg_start": "zero",
+     "init": "atb",
+     "schedule": "linear",
+     "damp": null,
+     "levels": 16,
+     "iters": 48,
+     "final_iters": 12,
+     "sigma_max": 0.46399999999999997,
+     "sigma_min": 0.0232,
+     "beta": 0.0116,
+     "alpha": [
+      80.0,
+      1.0
+     ],
+     "delta": 0.0005382399999999999
+    },
+    "n_seeds": 10
+   },
+   "sgpnp": {
+    "config": {
+     "K": 60,
+     "L": 50,
+     "sigma_cond": [
+      1.0,
+      0.02
+     ],
+     "sigma_inject": null,
+     "lam": 1.4863258026159336,
+     "tau": 0.5,
+     "cg_start": "zero"
+    },
+    "n_seeds": 10
+   }
+  },
+  "flair_x10": {
+   "sense": {
+    "config": {
+     "rt": 25,
+     "L": 10
+    },
+    "n_seeds": 1
+   },
+   "dmod": {
+    "config": {
+     "T": 30,
+     "S": 5,
+     "K": 1,
+     "L": 3,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0116,
+     "sigma_th": 0.06
+    },
+    "n_seeds": 10
+   },
+   "diffpir": {
+    "config": {
+     "T": 60,
+     "L": 1,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0116,
+     "lam": 0.125,
+     "zeta": 1.0
+    },
+    "n_seeds": 10
+   },
+   "dds": {
+    "config": {
+     "T": 60,
+     "L": 2,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0116,
+     "zeta": 1.0,
+     "final": "dc"
+    },
+    "n_seeds": 10
+   },
+   "daps": {
+    "config": {
+     "T": 30,
+     "ode_steps": 2,
+     "L_steps": 20,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0116,
+     "gamma_0": 3.3639999999999996e-05,
+     "gamma_decay": 0.01
+    },
+    "n_seeds": 10
+   },
+   "dps": {
+    "config": {
+     "T": 60,
+     "sigma_max": 5.0,
+     "sigma_min": 0.02,
+     "step": 15.0
+    },
+    "n_seeds": 10
+   },
+   "snore": {
+    "config": {
+     "L": 50,
+     "cg_start": "zero",
+     "init": "atb",
+     "schedule": "linear",
+     "damp": null,
+     "levels": 16,
+     "iters": 48,
+     "final_iters": 12,
+     "sigma_max": 0.46399999999999997,
+     "sigma_min": 0.0232,
+     "beta": 0.0116,
+     "alpha": [
+      80.0,
+      1.0
+     ],
+     "delta": 0.0005382399999999999
+    },
+    "n_seeds": 10
+   },
+   "sgpnp": {
+    "config": {
+     "K": 60,
+     "L": 50,
+     "sigma_cond": [
+      1.0,
+      0.02
+     ],
+     "sigma_inject": null,
+     "lam": 1.4863258026159336,
+     "tau": 0.5,
+     "cg_start": "zero"
+    },
+    "n_seeds": 10
+   }
+  }
+ }
+}

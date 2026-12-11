@@ -1,0 +1,375 @@
+{
+ "note": "Tuning set: 100 slices (T1 34, T2 33, FLAIR 33) from 30 volumes disjoint from the test volumes and patients. Slice indices are 0-based.",
+ "items": [
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t1",
+   "file": "file_brain_AXT1_202_2020188.h5",
+   "archive_batch": 1,
+   "slices": [
+    2,
+    6,
+    9,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t1",
+   "file": "file_brain_AXT1_206_2060024.h5",
+   "archive_batch": 1,
+   "slices": [
+    2,
+    6,
+    9,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t1",
+   "file": "file_brain_AXT1_202_2020342.h5",
+   "archive_batch": 1,
+   "slices": [
+    2,
+    6,
+    9,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t1",
+   "file": "file_brain_AXT1_202_2020305.h5",
+   "archive_batch": 0,
+   "slices": [
+    2,
+    6,
+    9,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t1",
+   "file": "file_brain_AXT1_202_2020474.h5",
+   "archive_batch": 0,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t1",
+   "file": "file_brain_AXT1_202_2120022.h5",
+   "archive_batch": 1,
+   "slices": [
+    2,
+    6,
+    11
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t1",
+   "file": "file_brain_AXT1_202_2020093.h5",
+   "archive_batch": 2,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t1",
+   "file": "file_brain_AXT1_201_6002885.h5",
+   "archive_batch": 0,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t1",
+   "file": "file_brain_AXT1_202_2020111.h5",
+   "archive_batch": 2,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t1",
+   "file": "file_brain_AXT1_201_6002786.h5",
+   "archive_batch": 1,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t2",
+   "file": "file_brain_AXT2_202_2020572.h5",
+   "archive_batch": 0,
+   "slices": [
+    2,
+    6,
+    9,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t2",
+   "file": "file_brain_AXT2_202_2020201.h5",
+   "archive_batch": 2,
+   "slices": [
+    2,
+    6,
+    9,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t2",
+   "file": "file_brain_AXT2_202_2020324.h5",
+   "archive_batch": 1,
+   "slices": [
+    2,
+    6,
+    9,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t2",
+   "file": "file_brain_AXT2_202_2020088.h5",
+   "archive_batch": 1,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t2",
+   "file": "file_brain_AXT2_202_2020306.h5",
+   "archive_batch": 0,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t2",
+   "file": "file_brain_AXT2_205_2050188.h5",
+   "archive_batch": 0,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t2",
+   "file": "file_brain_AXT2_205_2050200.h5",
+   "archive_batch": 1,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t2",
+   "file": "file_brain_AXT2_205_2050183.h5",
+   "archive_batch": 0,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t2",
+   "file": "file_brain_AXT2_202_2020257.h5",
+   "archive_batch": 2,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "t2",
+   "file": "file_brain_AXT2_202_2020138.h5",
+   "archive_batch": 0,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "flair",
+   "file": "file_brain_AXFLAIR_201_6002975.h5",
+   "archive_batch": 0,
+   "slices": [
+    2,
+    6,
+    9,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "flair",
+   "file": "file_brain_AXFLAIR_200_6002656.h5",
+   "archive_batch": 2,
+   "slices": [
+    2,
+    6,
+    9,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "flair",
+   "file": "file_brain_AXFLAIR_200_6002581.h5",
+   "archive_batch": 0,
+   "slices": [
+    2,
+    5,
+    8,
+    11
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "flair",
+   "file": "file_brain_AXFLAIR_205_6000163.h5",
+   "archive_batch": 0,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "flair",
+   "file": "file_brain_AXFLAIR_201_6002899.h5",
+   "archive_batch": 2,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "flair",
+   "file": "file_brain_AXFLAIR_201_6003000.h5",
+   "archive_batch": 1,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "flair",
+   "file": "file_brain_AXFLAIR_201_6002872.h5",
+   "archive_batch": 0,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "flair",
+   "file": "file_brain_AXFLAIR_200_6002483.h5",
+   "archive_batch": 0,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "flair",
+   "file": "file_brain_AXFLAIR_201_6002874.h5",
+   "archive_batch": 0,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  },
+  {
+   "dataset": "fastMRI brain (multicoil val)",
+   "split": "validation",
+   "contrast": "flair",
+   "file": "file_brain_AXFLAIR_210_6001919.h5",
+   "archive_batch": 1,
+   "slices": [
+    2,
+    8,
+    13
+   ]
+  }
+ ]
+}

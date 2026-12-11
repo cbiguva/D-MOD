@@ -1,1 +1,0 @@
-../../../python/bart.py

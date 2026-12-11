@@ -1,0 +1,213 @@
+{
+ "note": "Settings of every Table I cell, as run (the per-method config passed to dmod.methods). n_seeds = runs per slice.",
+ "settings": {
+  "knee_x3": {
+   "sense": {
+    "config": {
+     "rt": 25,
+     "L": 10
+    },
+    "n_seeds": 1
+   },
+   "dmod": {
+    "config": {
+     "T": 30,
+     "S": 5,
+     "K": 1,
+     "L": 3,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0185,
+     "sigma_th": 0.06
+    },
+    "n_seeds": 10
+   },
+   "diffpir": {
+    "config": {
+     "T": 60,
+     "L": 1,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0185,
+     "lam": 0.125,
+     "zeta": 1.0
+    },
+    "n_seeds": 10
+   },
+   "dds": {
+    "config": {
+     "T": 60,
+     "L": 2,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0185,
+     "zeta": 1.0,
+     "final": "dc"
+    },
+    "n_seeds": 10
+   },
+   "daps": {
+    "config": {
+     "T": 30,
+     "ode_steps": 2,
+     "L_steps": 20,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0185,
+     "gamma_0": 8.556249999999999e-05,
+     "gamma_decay": 0.01
+    },
+    "n_seeds": 10
+   },
+   "dps": {
+    "config": {
+     "T": 60,
+     "sigma_max": 5.0,
+     "sigma_min": 0.02,
+     "step": 15.0
+    },
+    "n_seeds": 10
+   },
+   "snore": {
+    "config": {
+     "L": 50,
+     "cg_start": "zero",
+     "init": "atb",
+     "schedule": "linear",
+     "damp": null,
+     "levels": 16,
+     "iters": 48,
+     "final_iters": 12,
+     "sigma_max": 0.74,
+     "sigma_min": 0.037,
+     "beta": 0.0185,
+     "alpha": [
+      80.0,
+      1.0
+     ],
+     "delta": 0.0013689999999999998
+    },
+    "n_seeds": 10
+   },
+   "sgpnp": {
+    "config": {
+     "K": 60,
+     "L": 50,
+     "sigma_cond": [
+      1.0,
+      0.02
+     ],
+     "sigma_inject": null,
+     "lam": 0.5843681519357197,
+     "tau": 0.5,
+     "cg_start": "zero"
+    },
+    "n_seeds": 10
+   }
+  },
+  "knee_x5": {
+   "sense": {
+    "config": {
+     "rt": 25,
+     "L": 10
+    },
+    "n_seeds": 1
+   },
+   "dmod": {
+    "config": {
+     "T": 30,
+     "S": 5,
+     "K": 1,
+     "L": 3,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0185,
+     "sigma_th": 0.06
+    },
+    "n_seeds": 10
+   },
+   "diffpir": {
+    "config": {
+     "T": 60,
+     "L": 1,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0185,
+     "lam": 0.125,
+     "zeta": 1.0
+    },
+    "n_seeds": 10
+   },
+   "dds": {
+    "config": {
+     "T": 60,
+     "L": 2,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0185,
+     "zeta": 1.0,
+     "final": "dc"
+    },
+    "n_seeds": 10
+   },
+   "daps": {
+    "config": {
+     "T": 30,
+     "ode_steps": 2,
+     "L_steps": 20,
+     "sigma_max": 1.0,
+     "sigma_min": 0.02,
+     "eta": 0.0185,
+     "gamma_0": 8.556249999999999e-05,
+     "gamma_decay": 0.01
+    },
+    "n_seeds": 10
+   },
+   "dps": {
+    "config": {
+     "T": 60,
+     "sigma_max": 5.0,
+     "sigma_min": 0.02,
+     "step": 15.0
+    },
+    "n_seeds": 10
+   },
+   "snore": {
+    "config": {
+     "L": 50,
+     "cg_start": "zero",
+     "init": "atb",
+     "schedule": "linear",
+     "damp": null,
+     "levels": 16,
+     "iters": 48,
+     "final_iters": 12,
+     "sigma_max": 0.74,
+     "sigma_min": 0.037,
+     "beta": 0.0185,
+     "alpha": [
+      80.0,
+      1.0
+     ],
+     "delta": 0.0013689999999999998
+    },
+    "n_seeds": 10
+   },
+   "sgpnp": {
+    "config": {
+     "K": 60,
+     "L": 50,
+     "sigma_cond": [
+      1.0,
+      0.02
+     ],
+     "sigma_inject": null,
+     "lam": 0.5843681519357197,
+     "tau": 0.5,
+     "cg_start": "zero"
+    },
+    "n_seeds": 10
+   }
+  }
+ }
+}

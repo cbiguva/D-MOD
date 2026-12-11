@@ -1,0 +1,8 @@
+{
+ "note": "Measured k-space noise level beta (per dataset / contrast), estimated from the k-space corners; used as eta / beta in every method.",
+ "t1": 0.0219,
+ "t2": 0.0218,
+ "flair": 0.0116,
+ "calgary": 0.0191,
+ "knee": 0.0185
+}
