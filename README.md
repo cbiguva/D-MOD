@@ -26,7 +26,7 @@ step size to tune.
 | `notebooks/` | `table1_fastmri_brain.ipynb`, `table1_calgary_campinas.ipynb`, `table1_fastmri_knee.ipynb` |
 | `scripts/` | Data preparation from the raw downloads |
 | `paper_results/` | The paper's Table I values, for comparison |
-| `weights/` | `download.py` fetches the priors from Zenodo |
+| `weights/` | `download.py` fetches the priors from Zenodo (doi:10.5281/zenodo.25103309) |
 | `third_party/edm/` | `dnnlib`, `torch_utils` from [NVlabs/edm](https://github.com/NVlabs/edm), needed to load the priors |
 
 ## Setup
@@ -38,7 +38,7 @@ pip install -r requirements.txt
 python weights/download.py
 ```
 
-A CUDA GPU is required. The two priors are EDM networks (`'ema'` key of the pickle):
+A CUDA GPU is required. The two priors are on Zenodo, [doi:10.5281/zenodo.25103309](https://doi.org/10.5281/zenodo.25103309); `download.py` checks their SHA-256. They are EDM networks (`'ema'` key of the pickle):
 
 | File | Prior | Used for |
 | --- | --- | --- |
@@ -78,10 +78,9 @@ table.show(table.summary("fastmri_brain"))
 ```
 
 The seeds of the paper are fixed (`dmod.run.BASE_SEED`, one noise stream per run), so a run does not depend on the batch
-size; results agree with the paper up to GPU floating-point differences. Every method but DPS reproduces our stored runs to
-within 0.001 dB per run. DPS backpropagates through the network at every step, which amplifies these differences: a single
-DPS run on an occasional slice can move by up to ~0.5 dB between two identical calls (e.g. Calgary-Campinas, first test slice),
-while the table means are unaffected.
+size; results agree with the paper up to GPU floating-point differences. Every method reproduces our stored runs on the
+first test slice of each dataset to within 0.005 dB per run (`dev/check_reproduction.csv`). DPS backpropagates through the
+network at every step, which can amplify these differences on an occasional slice; the table means are unaffected.
 
 ## Using D-MOD on other data
 

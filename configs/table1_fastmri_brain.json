@@ -48,13 +48,13 @@
    },
    "daps": {
     "config": {
-     "T": 30,
-     "ode_steps": 2,
-     "L_steps": 20,
+     "T": 60,
+     "ode_steps": 1,
+     "L_steps": 50,
      "sigma_max": 1.0,
      "sigma_min": 0.02,
      "eta": 0.0219,
-     "gamma_0": 0.0001199025,
+     "gamma_0": 5e-05,
      "gamma_decay": 0.01
     },
     "n_seeds": 10
@@ -64,7 +64,9 @@
      "T": 60,
      "sigma_max": 5.0,
      "sigma_min": 0.02,
-     "step": 15.0
+     "sampler": "ddpm",
+     "step": 10.0,
+     "guidance": "vp"
     },
     "n_seeds": 10
    },
@@ -152,13 +154,13 @@
    },
    "daps": {
     "config": {
-     "T": 30,
-     "ode_steps": 2,
-     "L_steps": 20,
+     "T": 60,
+     "ode_steps": 1,
+     "L_steps": 50,
      "sigma_max": 1.0,
      "sigma_min": 0.02,
      "eta": 0.0219,
-     "gamma_0": 0.0001199025,
+     "gamma_0": 5e-05,
      "gamma_decay": 0.01
     },
     "n_seeds": 10
@@ -168,7 +170,9 @@
      "T": 60,
      "sigma_max": 5.0,
      "sigma_min": 0.02,
-     "step": 15.0
+     "sampler": "ddpm",
+     "step": 10.0,
+     "guidance": "vp"
     },
     "n_seeds": 10
    },
@@ -256,13 +260,13 @@
    },
    "daps": {
     "config": {
-     "T": 30,
-     "ode_steps": 2,
-     "L_steps": 20,
+     "T": 60,
+     "ode_steps": 1,
+     "L_steps": 50,
      "sigma_max": 1.0,
      "sigma_min": 0.02,
      "eta": 0.0218,
-     "gamma_0": 0.00011881,
+     "gamma_0": 5e-05,
      "gamma_decay": 0.01
     },
     "n_seeds": 10
@@ -272,7 +276,9 @@
      "T": 60,
      "sigma_max": 5.0,
      "sigma_min": 0.02,
-     "step": 15.0
+     "sampler": "ddpm",
+     "step": 10.0,
+     "guidance": "vp"
     },
     "n_seeds": 10
    },
@@ -360,13 +366,13 @@
    },
    "daps": {
     "config": {
-     "T": 30,
-     "ode_steps": 2,
-     "L_steps": 20,
+     "T": 60,
+     "ode_steps": 1,
+     "L_steps": 50,
      "sigma_max": 1.0,
      "sigma_min": 0.02,
      "eta": 0.0218,
-     "gamma_0": 0.00011881,
+     "gamma_0": 5e-05,
      "gamma_decay": 0.01
     },
     "n_seeds": 10
@@ -376,7 +382,9 @@
      "T": 60,
      "sigma_max": 5.0,
      "sigma_min": 0.02,
-     "step": 15.0
+     "sampler": "ddpm",
+     "step": 10.0,
+     "guidance": "vp"
     },
     "n_seeds": 10
    },
@@ -464,13 +472,13 @@
    },
    "daps": {
     "config": {
-     "T": 30,
-     "ode_steps": 2,
-     "L_steps": 20,
+     "T": 60,
+     "ode_steps": 1,
+     "L_steps": 50,
      "sigma_max": 1.0,
      "sigma_min": 0.02,
      "eta": 0.0116,
-     "gamma_0": 3.3639999999999996e-05,
+     "gamma_0": 5e-05,
      "gamma_decay": 0.01
     },
     "n_seeds": 10
@@ -480,7 +488,9 @@
      "T": 60,
      "sigma_max": 5.0,
      "sigma_min": 0.02,
-     "step": 15.0
+     "sampler": "ddpm",
+     "step": 10.0,
+     "guidance": "vp"
     },
     "n_seeds": 10
    },
@@ -568,13 +578,13 @@
    },
    "daps": {
     "config": {
-     "T": 30,
-     "ode_steps": 2,
-     "L_steps": 20,
+     "T": 60,
+     "ode_steps": 1,
+     "L_steps": 50,
      "sigma_max": 1.0,
      "sigma_min": 0.02,
      "eta": 0.0116,
-     "gamma_0": 3.3639999999999996e-05,
+     "gamma_0": 5e-05,
      "gamma_decay": 0.01
     },
     "n_seeds": 10
@@ -584,7 +594,9 @@
      "T": 60,
      "sigma_max": 5.0,
      "sigma_min": 0.02,
-     "step": 15.0
+     "sampler": "ddpm",
+     "step": 10.0,
+     "guidance": "vp"
     },
     "n_seeds": 10
    },

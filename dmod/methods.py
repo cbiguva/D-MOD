@@ -228,7 +228,12 @@ def daps(ctx, T=30, ode_steps=4, L_steps=20, sigma_max=5.0, sigma_min=0.01, rho=
     return out
 
 
-def dps(ctx, T=300, sigma_max=5.0, sigma_min=0.002, rho=7, step=0.95):
+def dps(ctx, T=60, sigma_max=5.0, sigma_min=0.02, rho=7, step=10.0, sampler="ddpm", guidance="vp"):
+    """DPS (Chung et al., Algorithm 1) on the EDM schedule. sampler "ddpm": the paper's ancestral sampling, i.e. the DDPM
+    posterior q(x_{k+1} | x_k, x0_hat) in VE form, mean x0 + (s'/s)^2 (x - x0), variance s'^2 (1 - (s'/s)^2); "ddim":
+    deterministic DDIM (eta 0). The guidance step is zeta grad_x ||y - A x0_hat||^2 / ||y - A x0_hat|| (the paper's
+    zeta_i = zeta' / ||y - A x0_hat||), up to a constant factor in zeta. guidance "vp": a constant zeta' in the paper's VP variable x / sqrt(1 + s^2),
+    i.e. step * sqrt((1 + s^2)(1 + s'^2)) in the EDM variable; "const": a constant step in the EDM variable."""
     t = edm_sigmas(T, sigma_max, sigma_min, rho, ctx.device)
     x = ctx.latents(t[0])
     for k in range(T):
@@ -239,7 +244,13 @@ def dps(ctx, T=300, sigma_max=5.0, sigma_min=0.002, rho=7, step=0.95):
             sse = 0.5 * (res**2).flatten(1).sum(1)
             grad = torch.autograd.grad(sse.sum(), x_hat)[0]
         grad = grad / torch.sqrt(sse).view(-1, 1, 1, 1)
-        x = (den + t[k + 1] * (x_hat - den) / t[k] - step * grad).detach()
+        zeta = step * torch.sqrt((1 + t[k] ** 2) * (1 + t[k + 1] ** 2)) if guidance == "vp" else step
+        if sampler == "ddpm":
+            r = (t[k + 1] / t[k]) ** 2
+            x = den + r * (x_hat - den) + t[k + 1] * torch.sqrt(1 - r) * ctx.latents(1.0)
+        else:
+            x = den + t[k + 1] * (x_hat - den) / t[k]
+        x = (x - zeta * grad).detach()
     return to_complex(x)
 
 
