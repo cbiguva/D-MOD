@@ -7,11 +7,27 @@ settings, and the slice lists of every experiment. The notebooks reproduce Table
 > [arXiv:2610.40110](https://arxiv.org/abs/2610.40110) (2026).
 
 Most diffusion-based MRI reconstruction methods are posterior *samplers*: each run returns a random draw, so a reproducible
-result needs many samples averaged together. D-MOD instead estimates a **mode** of the posterior. Each iteration is a
-minorize-maximize step on a lower bound of the smoothed log-posterior, so every iteration increases the objective, with no
-step size to tune.
+result needs many samples averaged together, at high cost. D-MOD instead estimates a **mode** of the posterior. Each
+iteration draws `S` noisy samples of the current estimate, denoises them with a standard pretrained diffusion model, and
+combines their average with the measured k-space by a conjugate-gradient (CG) solve; the noise level is annealed on a fixed
+schedule. These steps are exactly a minorize-maximize iteration on a lower bound of the smoothed log-posterior, so every
+iteration increases the objective, with no step size or Lipschitz constant to set. Averaging the `S` denoised estimates
+reduces the Monte Carlo error of each update, and with it the run-to-run variance.
+
+On fastMRI brain (T1, T2, FLAIR), Calgary-Campinas and fastMRI knee, a single D-MOD run matches or exceeds the single-run
+accuracy of every baseline (DPS, DAPS, DDS, DiffPIR, SNORE-P, SGPnP), by up to 0.6 dB, and comes within 0.13-0.72 dB of
+the best baseline's ten-run average at 13-22x lower cost.
 
 ![D-MOD schematic](assets/schematic.png)
+
+**D-MOD overview.** Starting from $x^{(0)} = 0$, at each noise level $\sigma_t$ the algorithm (i) renoises the current
+estimate $x_k$ into samples $x_{t,s}$; (ii) denoises each sample with the diffusion model, $\hat{x}_0(x_{t,s})$ (×S);
+(iii) averages the denoised estimates to obtain $\tilde{x}_0$; and (iv) maximizes the surrogate by $L$ CG steps on the
+quadratic data-consistency system, giving $x^{(n)}_{k+1}$. The orange loop repeats these steps $K$ times at one noise
+level (×K). The annealing arrow then moves to the next, lower level, warm-started from the current output,
+$x^{(n+1)} = x^{(n)}_K$; the noise scale is annealed from $\sigma_{\max}$ to $\sigma_{\min}$ over $T$ levels (total
+NFE $= K \sum_t S_t$). The image panels show $x_{t,s}$, $\hat{x}_0(x_{t,s})$, $\tilde{x}_0$ and $x^{(n)}_{k+1}$ at
+selected levels, each repeated $K$ times (×K).
 
 ## Contents
 
