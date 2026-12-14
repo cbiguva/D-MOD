@@ -1,5 +1,5 @@
 {
- "note": "Settings of every Table I cell, as run (the per-method config passed to dmod.methods). n_seeds = runs per slice.",
+ "note": "Settings of every Table I cell, as run (the per-method config passed to methods/methods.py). n_seeds = runs per slice.",
  "settings": {
   "t1_x5": {
    "sense": {

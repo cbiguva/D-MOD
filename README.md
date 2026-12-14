@@ -25,7 +25,7 @@ estimate $`x_k`$ into samples $`x_{t,s}`$; (ii) denoises each sample with the di
 (iii) averages the denoised estimates to obtain $`\tilde{x}_0`$; and (iv) maximizes the surrogate by $`L`$ CG steps on the
 quadratic data-consistency system, giving $`x^{(n)}_{k+1}`$. The orange loop repeats these steps $`K`$ times at one noise
 level (×K). The annealing arrow then moves to the next, lower level, warm-started from the current output,
-$`x^{(n+1)} = x^{(n)}_K`$; the noise scale is annealed from $`\sigma_{\max}`$ to $`\sigma_{\min}`$ over $`T`$ levels (total
+$`x^{(n)}_K \rightarrow x^{(n+1)}`$; the noise scale is annealed from $`\sigma_{\max}`$ to $`\sigma_{\min}`$ over $`T`$ levels (total
 NFE $`= K \sum_t S_t`$). The image panels show $`x_{t,s}`$, $`\hat{x}_0(x_{t,s})`$, $`\tilde{x}_0`$ and $`x^{(n)}_{k+1}`$ at
 selected levels, each repeated $`K`$ times (×K).
 
@@ -33,10 +33,10 @@ selected levels, each repeated $`K`$ times (×K).
 
 | Path | |
 | --- | --- |
-| `dmod/methods.py` | D-MOD and the baselines: DiffPIR, DDS, DAPS, DPS, SNORE-P (annealed SNORE-Prox), SGPnP, and regularized SENSE |
-| `dmod/core.py` | SENSE operator and CG solver, sampling masks, EDM denoiser wrapper, per-run noise streams, PSNR / SSIM |
-| `dmod/run.py` | Reconstruct a set of slices with one method and score every run |
-| `dmod/table.py`, `dmod/data.py` | Table I: datasets, runs, summary statistics (Holm-corrected Wilcoxon and paired t-tests) |
+| `methods/methods.py` | D-MOD and the baselines: DiffPIR, DDS, DAPS, DPS, SNORE-P (annealed SNORE-Prox), SGPnP, and regularized SENSE |
+| `methods/core.py` | SENSE operator and CG solver, sampling masks, EDM denoiser wrapper, per-run noise streams, PSNR / SSIM |
+| `methods/run.py` | Reconstruct a set of slices with one method and score every run |
+| `methods/table.py`, `methods/data.py` | Table I: datasets, runs, summary statistics (Holm-corrected Wilcoxon and paired t-tests) |
 | `configs/` | The setting of every method in every Table I cell, exactly as run; the measured noise levels |
 | `splits/` | Test slice lists (fastMRI brain, fastMRI knee, Calgary-Campinas) and the brain validation (tuning) slices |
 | `notebooks/` | `table1_fastmri_brain.ipynb`, `table1_calgary_campinas.ipynb`, `table1_fastmri_knee.ipynb` |
@@ -87,13 +87,13 @@ From Python:
 
 ```python
 import torch
-from dmod import table
+from methods import table
 
 table.run_table("fastmri_brain", torch.device("cuda:0"), methods=["dmod", "diffpir"])
 table.show(table.summary("fastmri_brain"))
 ```
 
-The seeds of the paper are fixed (`dmod.run.BASE_SEED`, one noise stream per run), so a run does not depend on the batch
+The seeds of the paper are fixed (`methods.run.BASE_SEED`, one noise stream per run), so a run does not depend on the batch
 size; results agree with the paper up to GPU floating-point differences. Every method reproduces our stored runs on the
 first test slice of each dataset to within 0.005 dB per run (`dev/check_reproduction.csv`). DPS backpropagates through the
 network at every step, which can amplify these differences on an occasional slice; the table means are unaffected.
@@ -102,9 +102,8 @@ network at every step, which can amplify these differences on an occasional slic
 
 ```python
 import torch
-from dmod import Ctx, load_prior, WEIGHTS
-from dmod.core import Denoiser, Sense, make_generators
-from dmod.methods import dmod
+from methods import Ctx, load_prior, WEIGHTS, dmod
+from methods.core import Denoiser, Sense, make_generators
 
 net = load_prior(device, WEIGHTS["brain"])
 op = Sense(coils, mask)                        # coils (B, C, H, W), mask broadcastable to it

@@ -26,8 +26,8 @@ def notebook(ds, d):
            "(SENSE: 1).\n\n**Before running:** the prior weights in `weights/` (`python weights/download.py`) and the "
            f"prepared slices in `data/{ds}/` (`python scripts/{d['prep']}`)."),
         code("import os, sys\nsys.path.insert(0, os.path.abspath('..'))\n\nimport pandas as pd\nimport torch\n\n"
-             "from dmod import table\n\nDATASET = '" + ds + "'\ndevice = torch.device('cuda:0')"),
-        md("## Settings\n\nThe configuration of every method, as passed to `dmod.methods` (one row per setting and method)."),
+             "from methods import table\n\nDATASET = '" + ds + "'\ndevice = torch.device('cuda:0')"),
+        md("## Settings\n\nThe configuration of every method, as passed to `methods/methods.py` (one row per setting and method)."),
         code("cfg = table.settings(DATASET)\n"
              "pd.DataFrame([{'setting': s, 'method': table.NAMES[m], 'seeds': v['n_seeds'], **v['config']}\n"
              "              for s, cells in cfg.items() for m, v in cells.items()]).fillna('')"),

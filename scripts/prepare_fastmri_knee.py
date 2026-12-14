@@ -22,7 +22,7 @@ import torch
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, REPO)
-import dmod.core  # noqa: E402,F401  (puts third_party/edm on the path)
+import methods.core  # noqa: E402,F401  (puts third_party/edm on the path)
 from torch_utils.misc import rss_normalization  # noqa: E402
 
 

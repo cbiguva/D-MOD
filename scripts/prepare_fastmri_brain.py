@@ -23,7 +23,7 @@ import torch
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, REPO)
-from dmod.core import KSPACE_SCALE  # noqa: E402
+from methods.core import KSPACE_SCALE  # noqa: E402
 
 SIZE = 320
 
