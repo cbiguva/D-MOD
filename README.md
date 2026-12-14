@@ -20,14 +20,14 @@ the best baseline's ten-run average at 13-22x lower cost.
 
 ![D-MOD schematic](assets/schematic.png)
 
-**D-MOD overview.** Starting from $x^{(0)} = 0$, at each noise level $\sigma_t$ the algorithm (i) renoises the current
-estimate $x_k$ into samples $x_{t,s}$; (ii) denoises each sample with the diffusion model, $\hat{x}_0(x_{t,s})$ (×S);
-(iii) averages the denoised estimates to obtain $\tilde{x}_0$; and (iv) maximizes the surrogate by $L$ CG steps on the
-quadratic data-consistency system, giving $x^{(n)}_{k+1}$. The orange loop repeats these steps $K$ times at one noise
+**D-MOD overview.** Starting from $`x^{(0)} = 0`$, at each noise level $`\sigma_t`$ the algorithm (i) renoises the current
+estimate $`x_k`$ into samples $`x_{t,s}`$; (ii) denoises each sample with the diffusion model, $`\hat{x}_0(x_{t,s})`$ (×S);
+(iii) averages the denoised estimates to obtain $`\tilde{x}_0`$; and (iv) maximizes the surrogate by $`L`$ CG steps on the
+quadratic data-consistency system, giving $`x^{(n)}_{k+1}`$. The orange loop repeats these steps $`K`$ times at one noise
 level (×K). The annealing arrow then moves to the next, lower level, warm-started from the current output,
-$x^{(n+1)} = x^{(n)}_K$; the noise scale is annealed from $\sigma_{\max}$ to $\sigma_{\min}$ over $T$ levels (total
-NFE $= K \sum_t S_t$). The image panels show $x_{t,s}$, $\hat{x}_0(x_{t,s})$, $\tilde{x}_0$ and $x^{(n)}_{k+1}$ at
-selected levels, each repeated $K$ times (×K).
+$`x^{(n+1)} = x^{(n)}_K`$; the noise scale is annealed from $`\sigma_{\max}`$ to $`\sigma_{\min}`$ over $`T`$ levels (total
+NFE $`= K \sum_t S_t`$). The image panels show $`x_{t,s}`$, $`\hat{x}_0(x_{t,s})`$, $`\tilde{x}_0`$ and $`x^{(n)}_{k+1}`$ at
+selected levels, each repeated $`K`$ times (×K).
 
 ## Contents
 
